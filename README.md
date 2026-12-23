@@ -51,8 +51,4 @@ I'm an aspiring Data Scientist passionate about transforming raw data into meani
 
 ---
 
-## 📊 GitHub Stats:
-
-![Valentine's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Valentineekwe&show_icons=true&theme=radical&count_private=true)
-
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Valentineekwe&layout=compact&theme=radical)
